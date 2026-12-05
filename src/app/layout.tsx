@@ -48,6 +48,8 @@ export const metadata: Metadata = {
     "Konoha",
   ],
   authors: [{ name: "@aestheticsguyz", url: "https://x.com/aestheticsguyz" }],
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
   openGraph: {
     title,
     description:
