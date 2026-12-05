@@ -50,6 +50,7 @@ export const metadata: Metadata = {
   authors: [{ name: "@aestheticsguyz", url: "https://x.com/aestheticsguyz" }],
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
+  verification: { google: "pa_iS8hXdCenOhv9THwF9Z_EHczbpI07-h8nEz8gYZk" },
   openGraph: {
     title,
     description:
