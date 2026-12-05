@@ -1,0 +1,243 @@
+{
+ "naruto": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABwBQCdASoUACQAPuFgoU0opiMiMA1REBwJZQC36oADTph7Jnjdop63WuB/wX2PSdY4lyUAAP7xzXdqmXCtQckMqdUvku9Jl6QD3V/5PLksC6ze5GE2sQggb6IuafaSIBXtH8MmvzG6AZJFXiGEv6+D0LNpTtRq3UgAAA==",
+  "dominant": "#ae704c",
+  "tint": "#e9ddd0"
+ },
+ "sasuke": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwBQCdASoUACQAPulqqE6pJiOiKrgN+SAdCWMAyUwitqtM+5E+rykmZF4tX3M3yvIMKMX4H+lmAAD+8dLwjcDulrgsJ5CmJpixgtG4bpGm0oeaoyV5CWSbRbjEbk8AU2eKDrN/FoXkgYohQb90F4Ji5ijwAA==",
+  "dominant": "#71619d",
+  "tint": "#e1dbdc"
+ },
+ "sakura": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwBACdASoUACQAPtVao00rJaMiNUgBYBqJZwDH5EOToaI95vBB2RQeHvIN0AD+8OZQMV+hqrQphnX3F11N71yE8AvOuzcXi/P1B3D5Ge+p6MG9kTdSZKe4IFZZtjG6PfysoKAA",
+  "dominant": "#905162",
+  "tint": "#e5d9d4"
+ },
+ "kakashi": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBQCdASoUACQAPuFgp004JaOiMAqrABwJaQDMlC5nWUK5Vyf+xba2dmgLTPBo9YrVcAAA/vBkPm+ByKPiMxG/xeYlPWDll1Xl+CL5r4daj3/M8+q51tFGNxwV67DgAAA=",
+  "dominant": "#485067",
+  "tint": "#dbd9d4"
+ },
+ "itachi": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBgCdASoUACQAPulepU6pJKMiMBVdUSAdCUAZgekQT2rEesPl8O3OJPROViUWzX1hs4i0lO+aEXwAAP72BgydOGI81/XN973S71dRDqeutG0sktFN+KmB8uJCBAbetzR41TCg3SfnkVoAKw96DgQkAAA=",
+  "dominant": "#a56a72",
+  "tint": "#e8dcd6"
+ },
+ "hinata": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoUACQAPuVcqE0+pSQiKq370ByJZQDQVB35izMNTTQEcMAAAP7waPTT1Vkzs+in0l6+LzDsY2W+ULklHcDGPkaCML9E13dSh1jPVg3pm6mu+3uug6yAAA==",
+  "dominant": "#76698a",
+  "tint": "#e2dcd9"
+ },
+ "lee": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBgCdASoUACQAPulep04pJKMiMBVdUSAdCWcAzUgubN4H8nvStshRkK6yO9lk3ueyTT2AETnOoxQAAP72CCP2hjGFyQdr+01A3Unee8MsWz7/2giCjd19nUMVQGz7NCg/1eJjk3lxrAeR6oAAAA==",
+  "dominant": "#ac7b5a",
+  "tint": "#e9dfd2"
+ },
+ "gaara": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBgCdASoUACQAPt1kpU0opiOiNVgIARAbiWcAzUgWbM71sNAUF606X3ljtFisrxvdGAAD4w/8fpcAAP7zbi9anlv0hqDODOOtlOxfL/hldHZQxtdrpkA8Ly7ht2K8CmIQtBQFgAA=",
+  "dominant": "#734851",
+  "tint": "#e1d8d1"
+ },
+ "shikamaru": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBgCdASoUACQAPulkqk6pJaOiMBVaqSAdCWkAzuwubMa8r2SGyAv2XdELAI79EXsgwfN1IfaLnAAA/vN4LrY9sgQZyvY4sY6xTQM9Jh83fYl0FVsG57QC+JrX3PoZRlQEPHjwv6Jej1TQAAA=",
+  "dominant": "#a08170",
+  "tint": "#e7e0d5"
+ },
+ "neji": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQBACdASoUACQAPtlapU0wpSOiMA1SEBsJZwDIIDDogdyiFYsCzZfEKq1qnIAA/vDAa473ynCkbHF5SOSKcviW81PAJVV6zR74utViMjiEdXb6D47Oc6f2LslwAA==",
+  "dominant": "#e8e8f8",
+  "tint": "#f1eee9"
+ },
+ "jiraiya": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBgCdASoUACQAPtlcp00oJaOiNVgMAQAbCWcAAD6Ov3APMkcES4mZuK6preNVs4XlD0DK3guHF8oAAP7zbjVGqMvxFlHZJTXbr8BLOGxBa41sv/mtWKdWfPeWUj5gNywsUzmxIiJkIAAA",
+  "dominant": "#8b5656",
+  "tint": "#e4dad2"
+ },
+ "tsunade": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQBQCdASoUACQAPtVYo00oJSMiOrZoAQAaiWUAznQWbV9XOEy50BJ5x/YScncOS2ViCCQA/vN3aIcDMY/WJZf3+OU/NmuOg4NY5b+CkkCEcwJRecXOO+5zAeRA1uem2hlgFI0ePRIZ9uQqAAA=",
+  "dominant": "#a99ca0",
+  "tint": "#e9e3dc"
+ },
+ "orochimaru": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBQCdASoUACQAPtleo00oJaMiNVgMAQAbCWkAAN2siOpBjclHs12eWQvLKxwZjlhppwAA/vEFJ+97BtTzDBLgL7vaLaXZSohwmH/BefoB33FZLpzsxwB7hLhD0JXQAAA=",
+  "dominant": "#5e5167",
+  "tint": "#ded9d4"
+ },
+ "minato": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwBACdASoUACQAPs1WoU01JSMiOrmYAqAZiWcAvKQwxX77Vpwdtby2pV9DMAD+8QeDA27QYQTdk5bpZcCO8g81GoDCWLWdA75KdUX1tcX2Va+10RX6fydLH84uKuoGkrY0IAAA",
+  "dominant": "#bf7962",
+  "tint": "#ecded4"
+ },
+ "hashirama": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBQCdASoUACQAPtVSok0oJKMiNVv8AQAaiWcAzjgtiiEbGKtnoRB7DPmxCTSvEEWxAAD+8DEH+9JxTvwy9vLUjHT1cEFg0DkY5HFVSUNWF2F0qeENraPnPxYjyrMcvoz8Geaa32AIKWQWbdxAAA==",
+  "dominant": "#845c52",
+  "tint": "#e3dad1"
+ },
+ "madara": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBgCdASoUACQAPuliqE6pJSOiKrgN+SAdCWUAyNQitmUu5uYNzyBKnFAbAX2ALlhXfdp5ZyIHXgAA/vYErbW7Y/dsd7d2zPAGdbgWbC9AnUalqijaKJJPboylQZb6WnLLP2t3tkENjGjwa08QhIHVFhqzIyPEMAA=",
+  "dominant": "#77545f",
+  "tint": "#e2d9d3"
+ },
+ "obito": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwBQCdASoUACQAPs1Wok0npSMiOrmYAPAZiWcAx+dT2bAHTd17ZC0RxyGbB2upBITLRE9J6juqgAD+83gXLrxisxrHC8ZU293PrUMa4c5py0EVvLYEj7nwhHPzkYI8yTMP6xR204f8+gwAAAA=",
+  "dominant": "#945342",
+  "tint": "#e6d9cf"
+ },
+ "pain": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwBQCdASoUACQAPuFapU0opSOiOrM4ARAcCWkAALsc0o1U+sqrgmwybXY3pojTMVbRjSpftQhcAAD+9ggpvzGfS+q6GA6mz/O43UtNjfZGnEi97goE9fhnXg4jaRio/CwTh1cyA7BwAA==",
+  "dominant": "#954f45",
+  "tint": "#e6d9cf"
+ },
+ "kisame": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBgCdASoUACQAPuFcp00opSOiMBqtURAcCWcAzjgWbPxUyIo3XOesUW10jxbv6R2iLVTh29MKAAAA/vHNatLJttwuvT3dTYjk61FJF0litPGQtjFDGC0xwjUxdP0abtB2MwLDT9/tXi0ao4fA+QAA",
+  "dominant": "#504e5f",
+  "tint": "#dcd8d3"
+ },
+ "bee": {
+  "width": 2160,
+  "height": 3840,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACwBQCdASoUACQAPuFkpk0opiOiMBVdURAcCWcA0MwubUOuqMeYZPqrABpMcdK5s7mhVLme1AAA/vN4crY9yZLeMYbfntDWRlwd/1NlwARimo6No7WqwA/+Sv740mlEPP+Pc8H0dZdsCCA8AAA=",
+  "dominant": "#92725a",
+  "tint": "#e5ded2"
+ }
+}
